@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farah Alsheyab | Software Engineering</title>
+  <meta name="description" content="Portfolio of Farah Alsheyab, Software Engineering: projects, skills and experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#home" class="logo" id="logo"></a>
+      <div class="tools">
+        <nav aria-label="Main">
+          <a href="#home">Home</a>
+          <a href="#about">About Me</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Portfolio</a>
+          <a href="#contact" class="pill">Contact Me</a>
+        </nav>
+        <button type="button" class="theme" id="theme" aria-label="Switch to light mode">
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 13a9 9 0 1 1-10-10 7 7 0 0 0 10 10z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.500 1.500M17.500 17.500L19 19M19 5l-1.500 1.500M6.500 17.500L5 19"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="scroll-bar" id="scroll-bar"></div>
+  </header>
+
+  <div class="rail" aria-label="Sections">
+    <a href="#home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></a>
+    <a href="#about" aria-label="About me"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></a>
+    <a href="#projects" aria-label="Portfolio"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></a>
+    <a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg></a>
+  </div>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="glow" aria-hidden="true"><i></i><i></i><b id="spot"></b></div>
+      <div class="wrap hero-inner">
+        <div class="hero-text">
+          <p class="hello">Hi, my name is</p>
+          <h1><span id="first-name"></span> <span id="last-name"></span></h1>
+          <p class="role" id="role"></p>
+          <p class="intro" id="intro"></p>
+          <div class="actions">
+            <a href="#about" class="button solid">Learn more about me</a>
+            <a href="#projects" class="button">View my work</a>
+          </div>
+        </div>
+        <div class="portrait">
+          <div class="ring"><div class="face" id="face"></div></div>
+          <p class="place"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.800 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="location"></span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <div class="wrap">
+        <header class="head reveal">
+          <h2>About Me</h2>
+          <p class="who">I'm <strong id="about-name"></strong>, <span id="about-role"></span></p>
+          <p id="about-text"></p>
+        </header>
+        <dl class="facts" id="facts"></dl>
+        <h3 class="sub reveal">Skills</h3>
+        <div class="skills" id="skill-cards"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="panel soft">
+      <div class="wrap">
+        <header class="head reveal"><h2>Experience</h2></header>
+        <ol class="timeline" id="timeline"></ol>
+        <h3 class="sub reveal">Courses</h3>
+        <div class="courses" id="course-cards"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="panel">
+      <div class="wrap">
+        <header class="head reveal">
+          <h2>Portfolio</h2>
+          <p id="projects-intro"></p>
+        </header>
+        <div class="portfolio">
+          <div class="filters" id="filters" aria-label="Filter projects"></div>
+          <div class="work" id="work"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel soft">
+      <div class="wrap">
+        <header class="head reveal"><h2>Contact Me</h2></header>
+        <div class="contact-box reveal">
+          <div class="contact-info">
+            <h3>Contact Info</h3>
+            <p><span>Email</span><a id="email" target="_blank" rel="noopener"></a></p>
+            <p class="phone"><span>Phone</span><a id="phone"></a></p>
+            <p><span>Location</span><b id="contact-location"></b></p>
+          </div>
+          <form id="message-form">
+            <label class="sr-only" for="from-name">Name</label>
+            <input id="from-name" placeholder="Name" required maxlength="80" autocomplete="name">
+            <label class="sr-only" for="subject">Subject</label>
+            <input id="subject" placeholder="Subject" maxlength="120">
+            <label class="sr-only" for="message">Message</label>
+            <textarea id="message" placeholder="Message" required maxlength="1500" rows="5"></textarea>
+            <button class="button solid">Send with Gmail</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <a href="#home" class="logo" id="foot-logo"></a>
+      <nav aria-label="Footer">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#projects">Portfolio</a><a href="#contact">Contact</a>
+      </nav>
+      <p>© <span id="year"></span> <span id="footer-name"></span></p>
+    </div>
+  </footer>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-bar">
+      <button type="button" class="arrow" id="dialog-prev" aria-label="Previous project">&#8592;</button>
+      <button type="button" class="arrow" id="dialog-next" aria-label="Next project">&#8594;</button>
+      <button type="button" class="button solid close" id="close-dialog">Close</button>
+    </div>
+    <div id="dialog-body"></div>
+  </dialog>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
