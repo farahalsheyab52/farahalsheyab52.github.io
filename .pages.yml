@@ -1,0 +1,83 @@
+# Pages CMS configuration: tells the editor which file to edit and where pictures go.
+media:
+  input: images
+  output: images
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: site
+    label: Website content
+    type: file
+    path: content.json
+    format: json
+    fields:
+      - name: name
+        label: Name
+        type: object
+        fields:
+          - { name: first, label: First name, type: string }
+          - { name: last, label: Last name, type: string }
+          - { name: short, label: Short name, type: string }
+      - { name: role, label: Role line, type: string }
+      - { name: about, label: About me, type: text }
+      - { name: photo, label: Photo, type: image }
+      - { name: location, label: Location, type: string }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: email, label: Email, type: string }
+          - { name: phone, label: Phone, type: string }
+      - name: facts
+        label: Quick facts
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: value, label: Value, type: string }
+      - name: experience
+        label: Experience
+        type: object
+        list: true
+        fields:
+          - { name: label, label: Label, type: string }
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Description, type: text }
+          - { name: points, label: Points, type: string, list: true }
+          - { name: projects, label: Project ids, type: string, list: true }
+      - { name: projectsIntro, label: Projects intro, type: text }
+      - name: projects
+        label: Projects
+        type: object
+        list: true
+        fields:
+          - { name: id, label: ID (English letters and dashes only), type: string }
+          - { name: title, label: Title, type: string }
+          - { name: short, label: Short title, type: string }
+          - { name: category, label: Category, type: string }
+          - { name: summary, label: Summary, type: text }
+          - { name: work, label: What we built, type: string, list: true }
+          - { name: learned, label: What I learned, type: string, list: true }
+          - { name: tech, label: Tech, type: string, list: true }
+          - { name: image, label: Main picture, type: image }
+          - { name: mobile, label: Phone picture, type: image }
+          - { name: gallery, label: More pictures, type: image, list: true }
+          - { name: link, label: Link, type: string }
+      - name: skills
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: text, label: Description, type: text }
+          - { name: projects, label: Project ids, type: string, list: true }
+      - name: courses
+        label: Courses
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Course, type: string }
+          - { name: place, label: Place, type: string }
