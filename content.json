@@ -1,11 +1,17 @@
 {
   "name": {
-    "first": "Farah",
+    "first": "Farahh",
     "last": "Alsheyab",
     "short": "Farah Alsheyab"
   },
   "role": "Software Engineering · Web Development · AI Agents",
   "about": "I am a Software Engineering graduate of Al-Balqa Applied University. I focus on building websites and their functionality, and on connecting them to databases and content management systems (CMS). I have a strong interest in AI agents, in using Claude and other AI platforms professionally, and in working within software teams.",
+  "photo": "",
+  "location": "Mahis, Al-Balqa, Jordan",
+  "contact": {
+    "email": "farahalsheyab52@gmail.com",
+    "phone": ""
+  },
   "facts": [
     {
       "label": "Education",
@@ -49,6 +55,7 @@
       "id": "family-tree",
       "title": "Diwan Family Tree",
       "short": "Family Tree",
+      "category": "Web Platform",
       "summary": "A platform for building and exploring family trees in 3D.",
       "work": [
         "A 3D tree in Arabic and English with zoom, rotate and collapsible branches.",
@@ -71,15 +78,15 @@
         "MySQL"
       ],
       "image": "images/family-tree-en.jpg",
-      "link": "",
       "mobile": "images/family-tree-en-mobile.jpg",
       "gallery": [],
-      "category": "Web Platform"
+      "link": ""
     },
     {
       "id": "oshrod",
       "title": "Oshrod (Gommayda)",
       "short": "Oshrod",
+      "category": "Game",
       "summary": "3D multiplayer chase games that run in the browser.",
       "work": [
         "Started as a hide and seek game and grew into four games: hide and seek, laser tag, hot potato and zombies.",
@@ -102,18 +109,18 @@
         "SQLite"
       ],
       "image": "images/oshrod-play.jpg",
-      "link": "https://oshrod.fun/",
       "mobile": "images/oshrod-mobile.jpg",
       "gallery": [
         "images/oshrod-games.jpg",
         "images/oshrod-laser.jpg"
       ],
-      "category": "Game"
+      "link": "https://oshrod.fun/"
     },
     {
       "id": "id-studio",
       "title": "ID Studio",
       "short": "ID Studio",
+      "category": "Web App",
       "summary": "An internal platform for a company's designs, templates and documents.",
       "work": [
         "Sections for social media, print, stationery and official paperwork.",
@@ -136,16 +143,15 @@
         "localStorage"
       ],
       "image": "images/id-studio-home.jpg",
-      "link": "",
       "mobile": "images/id-studio-mobile.jpg",
       "gallery": [],
-      "category": "Web App"
+      "link": ""
     },
     {
       "id": "task-ai",
       "title": "TASK AI",
-      "category": "Education Platform",
       "short": "TASK AI",
+      "category": "Education Platform",
       "summary": "An academic and clinical platform connecting dentistry instructors and students.",
       "work": [
         "Separate sign-in and screens for students and instructors.",
@@ -237,11 +243,5 @@
       "title": "English Language",
       "place": "British Council"
     }
-  ],
-  "contact": {
-    "email": "farahalsheyab52@gmail.com",
-    "phone": ""
-  },
-  "photo": "",
-  "location": "Mahis, Al-Balqa, Jordan"
+  ]
 }
